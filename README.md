@@ -5,6 +5,12 @@
 ![Google Gemini API](https://img.shields.io/badge/Google%20Gemini%20API-Free%20Tier-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![KVKK Gizlilik Kalkanı](https://img.shields.io/badge/KVKK-Yerel%20Gizlilik%20Kalkan%C4%B1-10B981?style=for-the-badge&logo=shield&logoColor=white)
 
+### 🚀 Canlı Demo
+
+[![Canlı Uygulamayı Aç](https://img.shields.io/badge/CANLI%20DEMO-Uygulamay%C4%B1%20%C5%9Eimdi%20Dene-DC2626?style=for-the-badge&logo=streamlit&logoColor=white)](https://sozlesme-risk-tarayicisi-u2lcad7driaj3c4gi8wgfb.streamlit.app/)
+
+👉 **[Kırmızı Bayrak — Canlı Uygulamayı Aç](https://sozlesme-risk-tarayicisi-u2lcad7driaj3c4gi8wgfb.streamlit.app/)** *(Kurulum veya API anahtarı gerekmeden tek tıkla demo sözleşmeleri hemen test edebilirsiniz)*
+
 > **İmza atmadan önce sözleşmelerdeki gizli tuzakları taraf rolünüze göre saniyeler içinde yakalayın.**  
 > Kira kontratları, freelance hizmet sözleşmeleri, iş/menajerlik anlaşmaları ve abonelik koşullarındaki riskli maddeleri **yerel KVKK kişisel veri maskelemesi** ve **Google AI Studio Free Tier (0 TL maliyet)** mimarisiyle analiz eden yapay zeka destekli hukuki ön inceleme uygulaması.
 
