@@ -1,0 +1,74 @@
+{
+  "document_type": "Freelance Yazılım ve UI/UX Hizmet Sözleşmesi",
+  "analyzed_role": "Freelancer / Hizmet Veren",
+  "safety_score": 18,
+  "executive_summary": "Bu freelance sözleşmesi hizmet veren açısından son derece dengesiz olup yüksek finansal ve mesleki riskler barındırmaktadır. Ön ödemesiz çalışma, sınırsız ücretsiz revizyon, ödeme yapılmadan fikri mülkiyet devri, 600.000 TL (5 kat) cezai şart ve 3 yıllık küresel sektör yasağı kabul edilemez kırmızı bayraklardır. Projeye başlamadan önce ödeme kilometre taşları, revizyon sınırı ve sorumluluk üst limiti mutlaka sözleşmeye eklenmelidir.",
+  "clauses": [
+    {
+      "clause_title": "Madde 3 — Sınırsız Ücretsiz Revizyon ve 48 Saat Zorunluluğu",
+      "page_or_section": "Sayfa 1, Madde 3",
+      "risk_level": "HIGH",
+      "exact_quote": "Müşteri, proje süresince ve teslimattan sonraki 6 ay boyunca tasarım, renk, yerleşim ve yeni özellik eklemeleri dahil olmak üzere sayı ve süre sınırı olmaksızın sınırsız ücretsiz revizyon talep edebilir.",
+      "risk_explanation": "Sınırsız revizyon ve 'yeni özellik ekleme' ifadesi, projenin hiç bitmemesine (scope creep) ve saatlik emeğinizin sıfırlanmasına yol açar.",
+      "suggested_revision": "Onaylanan teknik kapsam dahilinde en fazla 2 (iki) tur revizyon hizmet bedeline dahildir. Ek revizyonlar ve kapsam dışı yeni özellik talepleri ayrı iş emri ve saatlik/günlük ek ücret üzerinden fiyatlandırılır."
+    },
+    {
+      "clause_title": "Madde 4 — Ödeme Yapılmadan Tüm Fikri Mülkiyetin Devri",
+      "page_or_section": "Sayfa 1, Madde 4",
+      "risk_level": "HIGH",
+      "exact_quote": "tüm kaynak kodlar, tasarımlar, taslaklar ve önceden geliştirilmiş kütüphane bileşenleri, hizmet bedeli henüz ödenmemiş olsa dahi oluşturulduğu anda kayıtsız şartsız Müşteri'nin mülkiyetine geçer.",
+      "risk_explanation": "Hem ödemeyi almadan tüm haklarınızı kaybedersiniz hem de daha önce başka projeler için geliştirdiğiniz kendi araç ve kütüphanelerinizi kullanma hakkınız riske girer.",
+      "suggested_revision": "Projeye özgü teslimatların fikri mülkiyet hakları, toplam sözleşme bedelinin Hizmet Veren hesabına eksiksiz ödenmesiyle birlikte Müşteri'ye devredilir. Hizmet Veren'in mevcut kütüphane ve genel bileşenleri kendi mülkiyetinde kalır."
+    },
+    {
+      "clause_title": "Madde 5 — Gerekçesiz Fesih ve Emek Karşılığını Ödememe",
+      "page_or_section": "Sayfa 1, Madde 5",
+      "risk_level": "HIGH",
+      "exact_quote": "Müşteri, projenin herhangi bir aşamasında hiçbir gerekçe göstermeksizin sözleşmeyi tek taraflı feshedebilir. Bu durumda Hizmet Veren o güne kadar tamamladığı işler ve harcadığı emek için hiçbir ücret, tazminat veya iptal bedeli (kill fee) talep edemez.",
+      "risk_explanation": "Projenin %90'ını bitirdiğiniz gün müşteri sözleşmeyi iptal edip size 0 TL ödeyebilir. Bu durum serbest çalışanlar için en tehlikeli tahsilat tuzağıdır.",
+      "suggested_revision": "Müşteri projeyi haklı neden olmaksızın feshederse, fesih tarihine kadar tamamlanan tüm kilometre taşları ve harcanan eforun bedeli ile kalan tutarın %20'si oranında iptal bedeli (kill fee) 7 iş günü içinde ödenir."
+    },
+    {
+      "clause_title": "Madde 6 — 5 Kat (600.000 TL) Cezai Şart ve Sınırsız Tazminat",
+      "page_or_section": "Sayfa 2, Madde 6",
+      "risk_level": "HIGH",
+      "exact_quote": "Teslim tarihinin 2 (iki) günden fazla gecikmesi... halinde Hizmet Veren, toplam sözleşme bedelinin 5 (beş) katı olan 600.000 TL tutarında nakdi cezai şartı ve Müşteri'nin dolaylı kâr kayıplarını üst sınır olmaksızın ödemeyi kabul eder.",
+      "risk_explanation": "120.000 TL'lik bir işte 3 günlük gecikme nedeniyle 600.000 TL ceza ve sınırsız dolaylı zarar tazminatı ödemek iflasa yol açabilecek ölçüde orantısızdır.",
+      "suggested_revision": "Hizmet Veren'in kusurundan kaynaklanan ve 10 iş gününü aşan gecikmelerde haftalık en fazla %2, toplamda sözleşme bedelinin %10'unu geçmeyen kesinti uygulanabilir. Hizmet Veren'in toplam sorumluluğu tahsil ettiği hizmet bedeli ile sınırlıdır ve dolaylı kâr kayıpları kapsam dışıdır."
+    },
+    {
+      "clause_title": "Madde 7 — 3 Yıllık Küresel Sektör ve Çalışma Yasağı",
+      "page_or_section": "Sayfa 2, Madde 7",
+      "risk_level": "HIGH",
+      "exact_quote": "Hizmet Veren, bu sözleşmenin sona ermesinden itibaren 3 (üç) yıl boyunca Türkiye ve dünya genelinde perakende, e-ticaret, yazılım veya dijital pazarlama alanında faaliyet gösteren hiçbir firmaya freelance ya da bordrolu hizmet veremez.",
+      "risk_explanation": "Bu madde fiilen mesleğinizi 3 yıl boyunca icra etmenizi engeller; tüm yazılım ve e-ticaret sektöründen men edilmeniz ekonomik özgürlüğünüzle bağdaşmaz.",
+      "suggested_revision": "Genel sektör çalışma yasağı kaldırılır; bunun yerine yalnızca Müşteri'nin gizli ticari sırlarının korunması (NDA) ve proje süresince doğrudan aynı niş ürünün kopyalanmaması taahhüdü düzenlenir."
+    },
+    {
+      "clause_title": "Madde 2 — Ön Ödemesiz Çalışma ve 90 İş Günü Belirsiz Vade",
+      "page_or_section": "Sayfa 1, Madde 2",
+      "risk_level": "MEDIUM",
+      "exact_quote": "herhangi bir ön ödeme (kapora) yapılmayacaktır. Ödeme, tüm projenin Müşteri tarafından tamamen beğenilip yayına alınmasından itibaren 90 (doksan) iş günü içinde Müşteri'nin uygun gördüğü taksitlerle yapılacaktır.",
+      "risk_explanation": "'Tamamen beğenilme' öznel bir kriterdir ve 90 iş günü yaklaşık 4,5 aya denk gelir. Nakit akışınızı ciddi biçimde bozar ve tahsilat riskini büyütür.",
+      "suggested_revision": "Proje bedeli; sözleşme imzasında %40 ön ödeme, tasarım/ara teslim onayında %30 ve final tesliminden itibaren en geç 7 iş günü içinde %30 olmak üzere 3 aşamada ödenir. Onay süresi teslimden itibaren 5 iş günüdür."
+    },
+    {
+      "clause_title": "Madde 8 — 12 Ay Ücretsiz Bakım ve İçerik Güncelleme Yükümlülüğü",
+      "page_or_section": "Sayfa 2, Madde 8",
+      "risk_level": "MEDIUM",
+      "exact_quote": "Proje canlıya alındıktan sonra 12 ay boyunca üçüncü parti sunucu güncellemeleri, tarayıcı değişiklikleri ve içerik güncellemeleri Hizmet Veren tarafından ücretsiz destek kapsamında yapılmaya devam edecektir.",
+      "risk_explanation": "1 yıl boyunca üçüncü parti değişiklikler ve içerik işleri için ücretsiz bakım vermek gizli bir yıllık ücretsiz iş yüküdür.",
+      "suggested_revision": "Final teslimden itibaren 30 gün boyunca yalnızca Hizmet Veren kodundan kaynaklanan yazılım hataları ücretsiz giderilir. İçerik güncellemeleri ve 12 aylık bakım talepleri ayrı bir aylık bakım paketi ile ücretlendirilir."
+    },
+    {
+      "clause_title": "Madde 9 — Karşılıklı Gizlilik (NDA)",
+      "page_or_section": "Sayfa 2, Madde 9",
+      "risk_level": "LOW",
+      "exact_quote": "Her iki taraf, proje süresince paylaştıkları ticari sırları, müşteri verilerini ve erişim bilgilerini üçüncü kişilerle paylaşmamayı... karşılıklı olarak taahhüt eder.",
+      "risk_explanation": "Gizlilik yükümlülüğünün her iki taraf için karşılıklı ve proje kapsamıyla sınırlı olması sektör standartlarına uygundur.",
+      "suggested_revision": "Madde dengelidir; gizlilik süresi (ör. 2 yıl) ve portfolyo gösterim izni eklenerek daha da netleştirilebilir."
+    }
+  ],
+  "revision_email_text": "Merhaba,\n\nE-ticaret projesi için paylaştığınız hizmet sözleşmesini inceledim. Projeye hızlı ve verimli bir şekilde başlayabilmek adına, standart freelance çalışma teamüllerine uygun olarak aşağıdaki maddelerin revize edilmesini rica ediyorum:\n\n1. Madde 2 (Ödeme Takvimi): %40 başlangıç ön ödemesi, %30 ara teslim ve %30 final teslim sonrası 7 iş günü içinde ödeme olacak şekilde güncellenmesi,\n2. Madde 3 (Revizyonlar): Kapsam dahilinde 2 tur revizyon hakkı tanınması, kapsam dışı yeni özelliklerin ek iş olarak fiyatlandırılması,\n3. Madde 4 (Fikri Mülkiyet): Hak devrinin tüm hizmet bedelinin ödenmesiyle gerçekleşmesi ve mevcut genel kütüphanelerimin hariç tutulması,\n4. Madde 5 (Fesih): Tek taraflı iptalde o güne kadar yapılan işlerin bedeli + %20 iptal bedelinin ödenmesi,\n5. Madde 6 & 7 (Cezai Şart ve Rekabet): 5 kat cezai şart ve 3 yıllık sektör yasağının kaldırılarak toplam sorumluluğun proje bedeliyle sınırlandırılması,\n6. Madde 8 (Bakım): 30 günlük hata düzeltme garantisi dışındaki bakım işlerinin ayrı destek sözleşmesine bağlanması.\n\nBu düzenlemelerle güncel sözleşmeyi ilettiğinizde çalışmaya hemen başlayabiliriz.\n\nİyi çalışmalar dilerim,",
+  "revision_whatsapp_text": "Merhaba, freelance sözleşme taslağını inceledim. Başlamadan önce birkaç kritik maddeyi dengeli hale getirelim:\n- Ödeme: %40 ön ödeme + %30 ara teslim + %30 final (7 iş günü vade).\n- Revizyon: Kapsam içi 2 tur revizyon dahil, yeni özellikler ek ücretli.\n- Fikri Mülkiyet: Ödeme tamamlandığında devredilsin.\n- İptal/Ceza/Rekabet: Fesihte yapılan emeğin bedeli ödensin; 600 bin TL ceza ve 3 yıllık sektör yasağı çıkarılsın; ücretsiz destek 30 gün hata düzeltme ile sınırlansın.\nGüncel halini paylaşırsanız hemen başlayabiliriz, teşekkürler!"
+}

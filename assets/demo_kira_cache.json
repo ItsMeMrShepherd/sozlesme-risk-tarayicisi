@@ -1,0 +1,74 @@
+{
+  "document_type": "Konut Kira Sözleşmesi",
+  "analyzed_role": "Kiracı",
+  "safety_score": 22,
+  "executive_summary": "Bu kira sözleşmesi Kiracı aleyhine çok sayıda ağır ve Türk Borçlar Kanunu'nun emredici hükümleriyle çelişen kırmızı bayrak içermektedir. Özellikle 5 kira tutarındaki iadesiz depozito, %100 yıllık keyfi zam, 7 günde tek taraflı tahliye ve bina ana tadilatlarının kiracıya yüklenmesi ciddi maddi ve hukuki tehlike oluşturmaktadır. Sözleşme mevcut haliyle imzalanmamalı; aşağıdaki revize maddeleri yazılı olarak kabul edilmeden ödeme yapılmamalıdır.",
+  "clauses": [
+    {
+      "clause_title": "Madde 3 — Kira Artış Oranı (%100 Keyfi Zam)",
+      "page_or_section": "Sayfa 1, Madde 3",
+      "risk_level": "HIGH",
+      "exact_quote": "Sözleşmenin yenilenmesi halinde yeni kira dönemindeki aylık kira bedeli, resmi TÜFE oranından bağımsız olarak her yıl en az %100 oranında veya Kiraya Veren'in tek taraflı belirleyeceği piyasa rayicine göre artırılacaktır.",
+      "risk_explanation": "Türk Borçlar Kanunu madde 344 uyarınca konut kiralarında yıllık artış oranı bir önceki kira yılının 12 aylık TÜFE ortalamasını aşamaz. Bu madde size öngörülemez ve yasal sınırın çok üzerinde bir kira yükü dayatmaktadır.",
+      "suggested_revision": "Yeni kira döneminde uygulanacak artış oranı, Türk Borçlar Kanunu madde 344 uyarınca TÜİK tarafından açıklanan bir önceki kira yılının on iki aylık ortalama TÜFE değişim oranını geçmeyecek şekilde belirlenir."
+    },
+    {
+      "clause_title": "Madde 4 — 5 Aylık İadesiz Depozito ve Tek Taraflı Mahsup",
+      "page_or_section": "Sayfa 1, Madde 4",
+      "risk_level": "HIGH",
+      "exact_quote": "Kiracı, sözleşme imzasında 5 (beş) aylık kira bedeli tutarında (140.000 TL) depozitoyu Kiraya Veren'in şahsi hesabına elden/nakit olarak ödeyecektir. Kiracı sözleşmeyi hangi sebeple olursa olsun 3 yıldan önce sonlandırırsa depozito hiçbir koşulda iade edilmez.",
+      "risk_explanation": "TBK madde 342 gereği konut kiralarında güvence bedeli en fazla 3 aylık kira bedeli olabilir ve vadeli banka hesabında güvence altına alınmalıdır. 5 kira depozito ve koşulsuz yanma şartı 140.000 TL'nizi kaybetme riski doğurur.",
+      "suggested_revision": "Güvence bedeli en fazla 2 (iki) aylık kira bedeli tutarındadır ve TBK m.342 uyarınca tarafların ortak onayı olmadan çekilemeyecek vadeli bir banka hesabına yatırılır. Konut olağan kullanım haliyle teslim edildiğinde depozito eksiksiz iade edilir."
+    },
+    {
+      "clause_title": "Madde 5 — 7 Günde Gerekçesiz Tahliye ve Günlük 10.000 TL Ceza",
+      "page_or_section": "Sayfa 1, Madde 5",
+      "risk_level": "HIGH",
+      "exact_quote": "Kiraya Veren, herhangi bir haklı neden göstermeksizin ve mahkeme kararına gerek kalmaksızın 7 (yedi) gün önceden SMS veya telefonla bildirimde bulunarak sözleşmeyi tek taraflı feshedebilir... Kiracı tahliye geciktiği her gün için 10.000 TL cezai şart öder.",
+      "risk_explanation": "Ev sahibi keyfi olarak sizi 1 hafta içinde evden çıkarmaya zorlayabilir ve günlük 10.000 TL gibi fahiş bir ceza tehdidiyle baskı kurabilir. Konut kiralarında tahliye yalnızca kanunda sayılan sınırlı sebeplerle ve yasal süreçle mümkündür.",
+      "suggested_revision": "Sözleşmenin feshi ve kiralananın tahliyesi, yalnızca 6098 sayılı Türk Borçlar Kanunu'nun konut ve çatılı işyeri kiralarına ilişkin emredici hükümleri çerçevesinde gerçekleştirilir. Tek taraflı cezai şart uygulanmaz."
+    },
+    {
+      "clause_title": "Madde 6 — Bina Ana Tesisat ve Büyük Tadilatların Kiracıya Yüklenmesi",
+      "page_or_section": "Sayfa 2, Madde 6",
+      "risk_level": "HIGH",
+      "exact_quote": "kombi değişimi, bina çatı akıntısı, dış cephe mantolama, asansör yenileme ve ana su/elektrik kolon tesisatından kaynaklanan tüm büyük tadilat ve demirbaş giderleri istisnasız olarak Kiracı tarafından karşılanacaktır.",
+      "risk_explanation": "Bina demirbaşları, çatı, mantolama, asansör yenileme ve ana tesisat arızaları mülk sahibinin sorumluluğundadır. Bu madde mülkün değerini artıran yüz binlerce liralık masrafı haksız şekilde sizin sırtınıza yükler.",
+      "suggested_revision": "Kiralananın olağan kullanımından kaynaklanan küçük bakım giderleri Kiracı'ya; bina ana tesisatı, çatı, dış cephe, asansör yenileme, kombi değişimi ve tüm demirbaş/yapısal onarım giderleri ise Kiraya Veren'e aittir."
+    },
+    {
+      "clause_title": "Madde 7 — Habersiz Anahtar ile Konuta Giriş Yetkisi",
+      "page_or_section": "Sayfa 2, Madde 7",
+      "risk_level": "MEDIUM",
+      "exact_quote": "Kiraya Veren, kiralanan konutun yedek anahtarını elinde bulunduracak olup Kiracı'ya önceden haber vermeksizin dilediği gün ve saatte konuta girerek denetim yapma... hakkına sahiptir.",
+      "risk_explanation": "Ev sahibinin izniniz olmadan eve girmesi konut dokunulmazlığının ihlali anlamına gelir ve özel hayat güvenliğinizi ciddi biçimde zedeler.",
+      "suggested_revision": "Kiraya Veren konutu yalnızca zorunlu bakım veya tahliye dönemindeki gösterim amaçlarıyla, en az 48 saat önceden yazılı bildirim yaparak ve Kiracı'nın mutabık kalacağı gün/saatte ziyaret edebilir."
+    },
+    {
+      "clause_title": "Madde 8 — 90 Gün Önceden Noter İhtarı ve 2 Yıl Otomatik Uzama",
+      "page_or_section": "Sayfa 2, Madde 8",
+      "risk_level": "MEDIUM",
+      "exact_quote": "Kiracı sözleşmeyi dönem sonunda yenilemek istemiyorsa bitiş tarihinden en az 90 (doksan) gün önce noter kanalıyla yazılı ihtarname göndermek zorundadır; aksi halde sözleşme aynı ağır şartlarla 2 yıl daha otomatik olarak uzar.",
+      "risk_explanation": "TBK m.347 uyarınca kiracının sözleşmeyi bitirmek için süre bitiminden en az 15 gün önce yazılı bildirim yapması yeterlidir ve uzama 1'er yıllık dönemler halinde olur. 90 gün + noter + 2 yıl bağlayıcılık gereksiz kısıtlama getirir.",
+      "suggested_revision": "Kiracı, sözleşme süresinin bitiminden en az 15 (on beş) gün önce yazılı bildirimde bulunarak sözleşmeyi sonlandırabilir. Bildirim yapılmazsa sözleşme yasal koşullarla 1 (bir) yıl süreyle uzar."
+    },
+    {
+      "clause_title": "Madde 2 — Kira Ödeme Günü ve IBAN Şeffaflığı",
+      "page_or_section": "Sayfa 1, Madde 2",
+      "risk_level": "LOW",
+      "exact_quote": "Aylık kira bedeli 28.000 TL olup her ayın en geç 5. iş günü akşamına kadar Kiraya Veren'in sözleşmede yazılı banka IBAN hesabına açıklamalı EFT/Havale yoluyla ödenecektir.",
+      "risk_explanation": "Kiranın banka hesabına açıklamalı EFT/Havale ile ödenmesi her iki taraf için de resmi ödeme ispatı sağlar ve vergi mevzuatına uygundur.",
+      "suggested_revision": "Madde dengeli ve yasal teamüllere uygundur; yalnızca Kiraya Veren'in tam IBAN ve hesap sahibi bilgisi sözleşmeye açıkça yazılmalıdır."
+    },
+    {
+      "clause_title": "Madde 9 — Abonelikler ve Olağan Kullanım Aidatı",
+      "page_or_section": "Sayfa 2, Madde 9",
+      "risk_level": "LOW",
+      "exact_quote": "Elektrik, su, doğalgaz ve internet abonelikleri teslim tarihinden itibaren 10 gün içinde Kiracı adına devralınacak; daireye ait olağan aylık apartman kullanım aidatları Kiracı tarafından düzenli olarak ödenecektir.",
+      "risk_explanation": "Kullanıma bağlı aboneliklerin ve olağan apartman giderlerinin kiracı tarafından üstlenilmesi standart ve dengeli bir uygulamadır.",
+      "suggested_revision": "Madde standarttır; demirbaş/yatırım niteliğindeki ek apartman ödemelerinin Kiraya Veren'e ait olduğu netleştirilerek korunabilir."
+    }
+  ],
+  "revision_email_text": "Sayın Mülk Sahibi,\n\nPaylaştığınız konut kira sözleşmesi taslağını inceledim. Süreci her iki taraf için de şeffaf, güvenli ve Türk Borçlar Kanunu'na tam uyumlu şekilde ilerletebilmek adına aşağıdaki maddelerde küçük düzenlemeler yapılmasını rica ediyorum:\n\n1. Madde 3 (Kira Artışı): Yıllık artış oranının TBK m.344 uyarınca 12 aylık TÜFE ortalaması ile sınırlandırılması,\n2. Madde 4 (Depozito): Güvence bedelinin yasal sınır içinde (en fazla 2 kira bedeli) tutulması ve olağan teslimde iade garantisinin eklenmesi,\n3. Madde 5 (Fesih/Tahliye): 7 günlük tek taraflı tahliye ve günlük 10.000 TL cezai şartın kaldırılarak yasal TBK tahliye hükümlerine atıf yapılması,\n4. Madde 6 (Demirbaşlar): Bina ana tesisatı, çatı, mantolama ve kombi değişimi gibi yapısal giderlerin mülk sahibi sorumluluğunda bırakılması,\n5. Madde 7 & 8 (Ziyaret ve Yenileme): Konut ziyaretlerinin en az 48 saat önce karşılıklı randevu ile yapılması ve ihbar süresinin yasal 15 gün / 1 yıllık yenileme olarak düzenlenmesi.\n\nBu düzenlemelerle güncellenmiş taslağı paylaşmanız halinde sözleşmeyi memnuniyetle imzalayabilirim.\n\nSaygılarımla,",
+  "revision_whatsapp_text": "Merhaba, kira sözleşmesi taslağını inceledim. Her iki taraf için de yasal ve net olması adına birkaç maddeyi revize edebilir miyiz?\n- Madde 3: Yıllık zam oranını yasal 12 aylık TÜFE sınırına çekelim.\n- Madde 4: Depozitoyu 2 kira bedeli yapıp iade şartını netleştirelim.\n- Madde 5 & 6: 7 günde tek taraflı tahliye/ceza maddesini çıkaralım; çatı, ana tesisat ve demirbaş onarımları ev sahibine ait olsun.\n- Madde 7 & 8: Eve ziyaretler 48 saat önceden randevuyla olsun; çıkış ihbarı yasal 15 gün olarak güncellensin.\nUygunsa güncel metin üzerinden hızlıca imzalayabiliriz, teşekkürler."
+}

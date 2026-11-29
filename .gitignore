@@ -1,0 +1,47 @@
+# Gizli anahtarlar ve yerel yapılandırmalar
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python sanal ortamları
+.venv/
+venv/
+env/
+ENV/
+
+# Python önbellek ve derleme artıkları
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Test ve analiz önbellekleri
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Geçici disk önbellekleri (hazır demo JSON dosyaları hariç)
+.cache/
+cache/
+*.cache.json
+!assets/demo_kira_cache.json
+!assets/demo_freelance_cache.json
+
+# Geçici test belgeleri
+ornek_menajerlik_sozlesmesi.pdf
+
+# IDE, günlük (log) ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+.agents/
+GEMINI.md

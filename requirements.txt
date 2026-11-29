@@ -1,0 +1,18 @@
+# Güncel Gemini SDK (Interactions API + Structured Outputs)
+google-genai>=3.5.0
+
+# Web Arayüzü
+streamlit>=1.42.0
+
+# Veri Doğrulama ve Ortam Değişkenleri
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+
+# Türkçe Unicode PDF Üretimi & Okuma / Önizleme
+fpdf2>=2.8.2
+pypdf>=5.1.0
+pypdfium2>=4.30.0
+Pillow>=11.0.0
+
+# Çevrimdışı Birim Testleri
+pytest>=8.3.0
