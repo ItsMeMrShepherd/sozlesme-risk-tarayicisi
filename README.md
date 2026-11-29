@@ -1,7 +1,14 @@
 # 🚩 Kırmızı Bayrak — AI Sözleşme & Evrak Risk Tarayıcısı
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Split--Screen%20UI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Google Gemini API](https://img.shields.io/badge/Google%20Gemini%20API-Free%20Tier-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![KVKK Gizlilik Kalkanı](https://img.shields.io/badge/KVKK-Yerel%20Gizlilik%20Kalkan%C4%B1-10B981?style=for-the-badge&logo=shield&logoColor=white)
+
 > **İmza atmadan önce sözleşmelerdeki gizli tuzakları taraf rolünüze göre saniyeler içinde yakalayın.**  
 > Kira kontratları, freelance hizmet sözleşmeleri, iş/menajerlik anlaşmaları ve abonelik koşullarındaki riskli maddeleri **yerel KVKK kişisel veri maskelemesi** ve **Google AI Studio Free Tier (0 TL maliyet)** mimarisiyle analiz eden yapay zeka destekli hukuki ön inceleme uygulaması.
+
+![Kırmızı Bayrak Arayüz Önizlemesi](assets/ekran_goruntusu.png)
 
 ---
 
@@ -35,6 +42,7 @@ Kırmızı Bayrak/
 ├── sample_generator.py                # Örnek sözleşme PDF'leri ve hazır demo JSON üreticisi
 ├── .streamlit/config.toml             # Kurumsal koyu tema yapılandırması
 ├── assets/
+│   ├── ekran_goruntusu.png            # Uygulama arayüz vitrin ekran görüntüsü
 │   ├── fonts/DejaVuSans.ttf           # Bulut uyumlu gömülü Türkçe Unicode fontu
 │   ├── ornek_kira_sozlesmesi.pdf      # Tek tıkla demo — Konut Kira Sözleşmesi
 │   ├── ornek_freelance_sozlesmesi.pdf # Tek tıkla demo — Freelance Hizmet Sözleşmesi
