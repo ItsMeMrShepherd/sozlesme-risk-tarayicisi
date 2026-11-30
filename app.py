@@ -808,6 +808,13 @@ CUSTOM_CSS = """
     .kb-key-guide a:hover {
         text-decoration: underline;
     }
+    .kb-key-trust-note {
+        font-size: 11.5px;
+        line-height: 1.48;
+        color: var(--kb-text-muted);
+        margin-top: 0.35rem;
+        margin-bottom: 0.45rem;
+    }
     .kb-disclaimer {
         margin-top: 2.2rem;
         padding: 0.9rem 1.2rem;
@@ -903,11 +910,20 @@ def _init_session_state() -> None:
         "custom_mask_names": "",
         "selected_model": resolve_default_model(),
         "sidebar_api_key": "",
+        "sidebar_api_key_input": "",
+        "sidebar_api_key_cleared": False,
         "pdf_page_index": 0,
     }
     for key, value in defaults.items():
         if key not in st.session_state:
             st.session_state[key] = value
+
+
+def _clear_sidebar_api_key() -> None:
+    """Kullanıcının girdiği API anahtarını tarayıcı oturumu belleğinden anında siler."""
+    st.session_state["sidebar_api_key"] = ""
+    st.session_state["sidebar_api_key_input"] = ""
+    st.session_state["sidebar_api_key_cleared"] = True
 
 
 _PLACEHOLDER_API_KEYS: frozenset[str] = frozenset(
@@ -1806,6 +1822,10 @@ def main() -> None:
 
         # 5) Ücretsiz API Anahtarı Bölümü + Rehber
         st.markdown('<div class="kb-sidebar-section-label">04 / Google AI Studio API</div>', unsafe_allow_html=True)
+        st.session_state["sidebar_api_key"] = str(
+            st.session_state.get("sidebar_api_key_input", st.session_state.get("sidebar_api_key", ""))
+        ).strip()
+
         active_key, key_source = _get_configured_api_key()
         if active_key:
             if key_source == ".env":
@@ -1817,12 +1837,33 @@ def main() -> None:
 
         entered_key = st.text_input(
             "GEMINI_API_KEY (İsteğe Bağlı)",
-            value=st.session_state.get("sidebar_api_key", ""),
+            key="sidebar_api_key_input",
             type="password",
             placeholder="AIza...",
             help="Kendi belgelerinizi canlı analiz etmek için ücretsiz Google AI Studio anahtarınızı girin.",
         )
         st.session_state["sidebar_api_key"] = entered_key.strip()
+
+        st.markdown(
+            """
+            <div class="kb-key-trust-note">
+                Anahtarınız sunucuya veya diske kaydedilmez; yalnızca mevcut tarayıcı oturumunuzda
+                tutulur ve sayfayı kapattığınızda otomatik silinir.
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+
+        if st.session_state.get("sidebar_api_key"):
+            st.button(
+                "Anahtarı Oturumdan Sil",
+                key="clear_sidebar_api_key_btn",
+                on_click=_clear_sidebar_api_key,
+                use_container_width=True,
+            )
+        elif st.session_state.get("sidebar_api_key_cleared"):
+            st.caption("✓ API anahtarı tarayıcı oturumundan temizlendi.")
+            st.session_state["sidebar_api_key_cleared"] = False
 
         st.markdown(
             """
